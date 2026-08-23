@@ -1,7 +1,7 @@
 [project]
 name = "ds-swe-arena"
 version = "0.1.0"
-description = "Add your description here"
+description = "One-month Python and software-engineering practice arena"
 readme = "README.md"
 authors = [
     { name = "meLuis", email = "luisespinozanav024@gmail.com" }
@@ -9,15 +9,13 @@ authors = [
 requires-python = ">=3.13"
 dependencies = []
 
-[project.scripts]
-ds-swe-arena = "ds_swe_arena.main:main"
-
-[build-system]
-requires = ["uv_build>=0.12.5,<0.13.0"]
-build-backend = "uv_build"
-
 [dependency-groups]
 dev = [
     "pytest>=9.1.1",
     "ruff>=0.16.4",
 ]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+testpaths = ["practice"]
+addopts = ["--import-mode=importlib", "-vv"]

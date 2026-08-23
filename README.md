@@ -1,24 +1,19 @@
 # DS/SWE Arena
 
-Personal training repository for rebuilding software-engineering fundamentals
-with Python and gradually moving into data science.
+Repaso intensivo de ingeniería de software durante un mes. Existe una sola
+ruta de trabajo: [`practice/`](practice/ROADMAP.md).
 
-## Areas
+Antes de empezar, lee [`MANUAL.md`](MANUAL.md).
 
-- `exercises/`: deliberate practice and unfinished attempts.
-- `src/ds_swe_arena/`: clean, reusable implementations.
-- `tests/`: automated tests for code in `src/`.
-- `notebooks/`: exploration, experiments, and visual analysis.
-
-## Commands
+Para ver exactamente cada test aprobado, lee [`TESTING.md`](TESTING.md) y usa
+`uv run pytest -vv`; `-q` oculta los nombres.
 
 ```bash
-uv run pytest
+uv sync
+uv run pytest practice/01_python_fundamentals/01_temperature_converter -q
 uv run ruff check .
 uv run ruff format .
-uv run ds-swe-arena
 ```
 
-Each exercise should include an implementation, tests, and a short complexity
-note. Try first; use AI for hints, review, and explanations rather than copying
-solutions.
+Data Science no forma parte de esta primera etapa. Se añadirá cuando termine
+este bloque, sin mezclar notebooks ni bibliotecas de datos con estos ejercicios.
