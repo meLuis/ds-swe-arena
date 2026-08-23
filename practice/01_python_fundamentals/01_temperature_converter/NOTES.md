@@ -23,8 +23,6 @@ Entiendo ahora que el tiempo indica la cantidad de operaciones aritméticas que 
 
 Entiendo que el espacio es la memoria temporal que se usó para la función/algoritmo, es independiente del input, pero seguramente inputs más complejos requerirán espacios más considerables, sin embargo la eficiencia del espacio se mide en el menor memoria temporal usada para responder la pregunta entiendase como estructura de dato usada segurametne una matriz es menos eficiente que una lista en terminos de espacios
 
-Por eso ambos son O(1) 1 sola operación y 1 solo recibimiento de datos, es lo que yo creo
-
-
+Por eso ambos son O(1) cantidad fija de operaciones
 
 una función pura es determinista y sin efectos secundarios, no toda funcion determinista es necesariamente pura
