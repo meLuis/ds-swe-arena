@@ -30,13 +30,33 @@ def ticket_price(age: int) -> float:
 
 - `list`: secuencia mutable y ordenada.
 - `tuple`: secuencia inmutable.
-- `dict`: asociación de claves únicas con valores.
+- `dict`: asociación de claves únicas con valores. `'clave' in mapping`
+  comprueba existencia; acceder a una clave ausente lanza `KeyError`.
 - `set`: valores únicos con búsquedas promedio O(1).
 
 Itera directamente sobre valores cuando no necesitas índices. Usa
 `enumerate` cuando sí los necesitas. Los métodos que modifican una colección
 pueden alterar datos que pertenecen al llamador; crea una copia cuando el
 contrato exige preservar la entrada.
+
+Mutar una entrada significa cambiar el objeto que te pasaron. Devolver un
+valor nuevo deja intacto lo que pertenecía al llamador. Ejemplo ajeno a los
+ejercicios:
+
+```python
+def mark_done_inplace(flags: list[bool]) -> None:
+    flags[0] = True  # muta la lista original
+
+
+def marked_done(flags: list[bool]) -> list[bool]:
+    return [True, *flags[1:]]  # lista nueva; `flags` no cambia
+```
+
+`flags[0] = True`, `append`, `sort` o `clear` mutan. `flags = flags + [True]`
+o una comprensión reasignan un nombre local: el llamador sigue viendo la lista
+antigua. Elige mutar cuando el contrato es actualizar estado compartido (una
+cola, un tablero). Elige copiar cuando el llamador debe poder reutilizar la
+entrada.
 
 ## Strings
 

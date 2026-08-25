@@ -36,7 +36,10 @@ class Node:
 
 En un BST, los valores menores están a la izquierda y los mayores a la
 derecha según el contrato elegido. Buscar e insertar cuestan O(h), donde `h`
-es la altura: O(log n) si está balanceado y O(n) en el peor caso.
+es la altura: O(log n) si está balanceado y O(n) en el peor caso. Un recorrido
+in-order visita izquierda, luego el nodo, luego derecha; sobre un BST eso
+produce los valores ya ordenados, sin llamar a `sorted`. Si un hijo no existe,
+esa rama no hace trabajo. Un duplicado se ignora si el contrato lo pide.
 
 ## Qué debes poder explicar
 

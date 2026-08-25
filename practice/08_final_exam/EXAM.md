@@ -1,7 +1,8 @@
 # Examen final — Python y fundamentos de SWE
 
 **Tiempo recomendado:** 3 horas 30 minutos  
-**Puntaje:** 100 puntos  
+**Puntaje:** 120 puntos en las preguntas. La rúbrica de abajo repondera la
+entrega a 100 para interpretar el resultado.  
 **Material permitido:** documentación oficial de Python y pytest. No se permite
 IA, copiar soluciones previas ni consultar tus `solution.py` durante la sesión.
 
@@ -14,16 +15,20 @@ bloqueaste. Una solución incompleta pero bien explicada recibe crédito parcial
 ### 1. Transformación de registros (8 puntos)
 
 Implementa una función que reciba una lista de diccionarios con las claves
-`name` y `score`, y retorne una nueva lista con nombres normalizados y score
-como `float`, conservando únicamente scores entre 0 y 100 inclusive. Define
-qué ocurre con registros inválidos y justifícalo.
+`name` y `score`, y retorne una **nueva** lista con nombres normalizados y
+score como `float`, conservando únicamente scores entre 0 y 100 inclusive. No
+mutes la lista de entrada ni los diccionarios originales. Define qué ocurre
+con registros inválidos y justifícalo.
 
-Incluye al menos cuatro tests propios.
+Incluye al menos cuatro tests propios, uno de ellos comprobando que la entrada
+queda intacta.
 
 ### 2. Explicación (7 puntos)
 
-Explica con un ejemplo pequeño la diferencia entre mutar una lista recibida y
-crear una lista nueva. Incluye cuándo elegirías cada comportamiento.
+Explica con un ejemplo pequeño **distinto** de los katas la diferencia entre
+mutar una lista recibida y crear una lista nueva. Incluye cuándo elegirías
+cada comportamiento. Un test verde en un ejercicio previo no sustituye esta
+explicación.
 
 ## Parte B — OOP (15 puntos)
 

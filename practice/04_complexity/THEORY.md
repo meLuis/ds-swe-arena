@@ -24,7 +24,9 @@ debes declarar qué convención estás usando.
 
 Las operaciones de un diccionario o conjunto son O(1) en promedio, no una
 garantía absoluta. Una solución puede intercambiar memoria adicional por menos
-tiempo.
+tiempo. Si un segundo recorrido anidado te deja en O(n²), pregunta si un
+diccionario o un conjunto puede recordar lo ya visto y bajar el tiempo a O(n)
+promedio.
 
 ## Método de análisis
 

@@ -9,6 +9,9 @@ estado que cambia en el tiempo.
 `__init__` establece un objeto válido. Los métodos reciben `self` y operan
 sobre ese estado. Un atributo con prefijo `_` comunica que es interno. Una
 propiedad de solo lectura permite consultar estado sin exponer cómo se guarda.
+`ValueError` rechaza un valor de dominio inválido; `KeyError` rechaza un
+identificador o clave que no existe. `sorted(items)` devuelve una lista nueva
+ordenada y no muta la colección original.
 
 Ejemplo no relacionado con los ejercicios:
 

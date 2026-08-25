@@ -21,6 +21,10 @@ merge combina dos secuencias ya ordenadas en O(n + m), usando dos índices.
 Breadth-first search explora por niveles usando una cola. En un grafo no
 ponderado, la primera vez que alcanza un nodo ha encontrado una ruta con el
 menor número de aristas. Debes registrar visitados para evitar repetir trabajo.
+Una cuadrícula es un grafo: cada celda libre es un nodo y sus vecinos son las
+celdas ortogonales (arriba, abajo, izquierda, derecha) que existan y no estén
+bloqueadas. El número de movimientos es la distancia en aristas. Guarda la
+distancia junto con la celda en la cola, o deriva de ir nivel por nivel.
 
 Ejemplo conceptual de recorrido por vecinos:
 
